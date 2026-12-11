@@ -32,7 +32,7 @@
     "@wordpress/eslint-plugin": "^27.0.0",
     "@wordpress/prettier-config": "^5.1.0",
     "@wp-playground/cli": "^3.1.62",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0",
     "prettier": "npm:wp-prettier@^3.9.6",
     "react": "^18.3.1",
